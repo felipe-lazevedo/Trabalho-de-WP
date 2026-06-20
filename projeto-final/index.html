@@ -1,0 +1,76 @@
+<!--  IDEIA: Um side de notas post it que salve as notas externamente com uma api e resturá-las devolta.
+
+TODO: 
+  *Front-end
+    Layout do espaço de trabalho
+    Layout das notas
+    Design de botões e backgrounds
+    Identidade gráfica
+  *Back-end
+    Padrão de Projeto
+    Criação de notas
+    Destruição de notas
+    Edição de notas
+    Posição de notas na página
+    Link de notas
+    Fusão de notas
+    Exportação e importação de notas em JSON
+    Integração com a API do google Drive
+
+  
+  RF:
+    Sistema de gerenciar notinhas
+    Sistema de escrever parágrafos nas notinhas
+    Adicionar e deletar parágrafos
+    Mudança dinâmica no tamanho das notas como resultado
+    Mover notinhas pela tela
+    Conectar Notas
+    Fundir Notas
+  RNF:
+
+-->
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+      ,
+      lang="pt-br"
+    />
+    <title>Note board</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="js/main.js" defer type="module"></script>
+  </head>
+
+  <body>
+    <header>
+      <div id="cabecalho" class="main-div">
+        <div class="botao">
+          <button id="add"><img src="css/plus.svg" /></button>
+        </div>
+
+        <!--<div class="botao">
+          <button id="remove"></button>
+          <img src="css/" />
+        </div>
+
+        <div class="botao">
+          <button id="conectar"></button>
+          <img src="css/" />-->
+        </div>
+      </div>
+    </header>
+    <section>
+      <div id="board" class="main-div">
+        
+      </div>
+    </section>
+    <footer>
+      <div id="foot" class="main-div"></div>
+    </footer>
+  </body>
+</html>

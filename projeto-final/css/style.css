@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.main-div {
+  width: 100%;
+  border: 0;
+}
+
+#cabecalho {
+  background-color: #e8ceeb;
+  height: 3em; /*placeholder*/
+
+  display: flex;
+}
+
+.botao {
+  background-color: #f25044;
+  width: 3em;
+  height: 3em;
+  padding: 0.5em;
+  margin-left: 1em;
+}
+
+.botao img {
+  width: 80%;
+}
+
+#board {
+  background-color: #eee5ee; /*placeholder*/
+  height: 1000px; /*placeholder*/
+  display: flex;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+.nota {
+  background-color: #ffeb39;
+  width: 6em;
+  height: 6em;
+  padding: 0.5em;
+  margin-left: 1em;
+  position: relative;
+}
+
+.addP {
+  width: 2em;
+  height: 2em;
+}
+
+.botaoP {
+  background-color: #f39a34;
+  width: 100%;
+  height: 100%;
+  padding: 0.5em;
+  position: relative;
+}
+
+.botaoP img {
+  width: 133%;
+}
+
+.p {
+  width: 6em;
+  background-color: #ffeb39;
+  border: none;
+}
+
+#foot {
+  background-color: #3c243f;
+  height: 2em; /*placeholder*/
+}
